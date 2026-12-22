@@ -1,0 +1,4 @@
+- build cmd to update the pairhelm runner version.
+- the pairhelm does not map a clear state (like error,success)
+- when task is complete and pr is not prepare it should be in a state of need to push something like this
+- 
